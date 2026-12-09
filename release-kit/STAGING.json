@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "record_type": "PLAY_ENROLLMENT_STAGE",
+  "repository": "riccardopinato/Neon-arcade-runner",
+  "source_sha": "53cfae4b6cca45ce0e3b9d5c74a483a16329f374",
+  "status": "WEB_CAPACITOR_ANDROID_BRIDGE_MISSING",
+  "application_id": null,
+  "release_kit_version": null,
+  "release_authorized": false,
+  "store_certified": false,
+  "reason": "React/TypeScript/Vite, config Capacitor, nessun android/ native scaffold, Ads/Billing web mock",
+  "owner_required": [
+    "Approve Android identity and actual advertising or paid scope",
+    "Verify legal/merchant identity and user support",
+    "Authorize submission after live device and Play internal testing"
+  ]
+}
